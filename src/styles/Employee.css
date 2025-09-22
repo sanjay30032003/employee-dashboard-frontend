@@ -1,0 +1,106 @@
+.employee-page {
+  margin-left: 220px; /* matches navbar */
+  padding: 20px;
+  background: #fff;
+  min-height: 100vh;
+}
+
+/* Header */
+.employee-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.employee-header h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-right input {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  width: 220px;
+  font-size: 0.9rem;
+}
+
+.header-right button {
+  background-color: #007bff;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.header-right button:hover {
+  background-color: #0056b3;
+}
+
+.header-icon {
+  font-size: 1.3rem;
+  color: #555;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.header-icon:hover {
+  color: #007bff;
+}
+
+.header-profile {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+/* Employee table styling */
+.employee-table {
+  width: 100%;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+  margin-top: 20px; /* space below header */
+}
+
+.employee-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.employee-table th,
+.employee-table td {
+  text-align: left;
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee;
+  font-size: 0.9rem;
+}
+
+.employee-table th {
+  background: #f9f9f9;
+  font-weight: 600;
+}
+
+.employee-table tr:hover {
+  background-color: #f5faff;
+}
+
+.employee-table td:last-child {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}

@@ -1,0 +1,92 @@
+.add-employee-page {
+  margin-left: 220px; /* shift for navbar */
+  padding: 30px;
+  background-color: #fff;
+  min-height: 100vh;
+}
+
+/* Header */
+.add-employee-header {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+.add-employee-header h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #2f3640;
+}
+
+/* Form container */
+.add-employee-form-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Two-column form */
+.employee-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 25px;
+}
+
+.employee-form .form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.employee-form label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.employee-form input,
+.employee-form select {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: border 0.2s;
+}
+.employee-form input:focus,
+.employee-form select:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+/* Buttons row */
+.employee-form-buttons {
+  grid-column: span 2;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.employee-form-buttons button {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.employee-form-buttons .cancel-btn {
+  background: #f1f2f6;
+  color: #333;
+}
+.employee-form-buttons .cancel-btn:hover {
+  background: #ddd;
+}
+
+.employee-form-buttons .confirm-btn {
+  background: #3498db;
+  color: #fff;
+}
+.employee-form-buttons .confirm-btn:hover {
+  background: #2980b9;
+}
